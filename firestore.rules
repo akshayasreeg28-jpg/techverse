@@ -1,0 +1,44 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global safety net: default-deny catch-all
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Helper functions
+    function isValidId(id) {
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    match /reports/{reportId} {
+      allow read, delete: if request.auth != null && resource.data.userId == request.auth.uid;
+      
+      allow create: if request.auth != null 
+        && request.auth.token.email_verified == true
+        && isValidId(reportId)
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.reportId is string && request.resource.data.reportId.size() <= 128
+        && request.resource.data.status is string && request.resource.data.status.size() <= 64
+        && (!('userEmail' in request.resource.data) || (request.resource.data.userEmail is string && request.resource.data.userEmail.size() <= 256))
+        && (!('description' in request.resource.data) || (request.resource.data.description is string && request.resource.data.description.size() <= 2000))
+        && (!('timestamp' in request.resource.data) || (request.resource.data.timestamp is string && request.resource.data.timestamp.size() <= 128))
+        && request.resource.data.keys().hasAll(['userId', 'reportId', 'status', 'timestamp'])
+        && request.resource.data.keys().size() <= 6;
+        
+      allow update: if request.auth != null
+        && request.auth.token.email_verified == true
+        && isValidId(reportId)
+        && request.resource.data.userId == resource.data.userId
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.reportId is string && request.resource.data.reportId.size() <= 128
+        && request.resource.data.status is string && request.resource.data.status.size() <= 64
+        && (!('userEmail' in request.resource.data) || (request.resource.data.userEmail is string && request.resource.data.userEmail.size() <= 256))
+        && (!('description' in request.resource.data) || (request.resource.data.description is string && request.resource.data.description.size() <= 2000))
+        && (!('timestamp' in request.resource.data) || (request.resource.data.timestamp is string && request.resource.data.timestamp.size() <= 128))
+        && request.resource.data.userId == resource.data.userId
+        && request.resource.data.reportId == resource.data.reportId
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'description', 'timestamp']);
+    }
+  }
+}

@@ -1,0 +1,388 @@
+[
+  {
+    "id": "report_seed1",
+    "photo": "/assets/pothole_road_damage.jpg",
+    "description": "Severe pavement cavity on the busy Anna Nagar Main Road. Multiple vehicles have suffered tyre blowouts, and cars are swerving into oncoming traffic to avoid it.",
+    "location": "Anna Nagar Main Road, Anna Nagar",
+    "timestamp": "2026-06-21T07:55:16.419Z",
+    "reporter_name": "Amit Patel",
+    "status": "Processed",
+    "current_step": "done",
+    "points_earned": 50,
+    "upvotes": 18,
+    "verifications": 3,
+    "verified_by": [
+      "Meera Sen",
+      "Vikram Malhotra",
+      "Kabir Roy"
+    ],
+    "comments": [
+      {
+        "id": "c_s1",
+        "author": "Rajesh Kumar",
+        "text": "This is highly critical! My scooter tire got punctured yesterday.",
+        "timestamp": "2026-06-22T07:55:16.420Z"
+      }
+    ],
+    "solutions": [
+      {
+        "id": "s_s1",
+        "title": "Apply High-Grade Acrylic Resin Patch",
+        "description": "Expedite cold patching before the monsoon rainfall triggers sub-base erosion.",
+        "upvotes": 9,
+        "creator": "Siddharth Sharma",
+        "status": "Under Review"
+      }
+    ],
+    "agent1_output": {
+      "category": "Pothole",
+      "description": "Severe pothole on busy central asphalt roadway.",
+      "visible_hazards": [
+        "Road surface cavitation",
+        "Tyre blowout hazard",
+        "Collision warning"
+      ],
+      "visual_confidence_score": 98
+    },
+    "agent2_output": {
+      "is_duplicate": false,
+      "matched_report_id": null,
+      "reasoning": "First report of this active pothole at Anna Nagar Main Road."
+    },
+    "agent3_output": {
+      "priority_score": 9,
+      "criticality_level": "Critical",
+      "department": "Roads & Buildings Department",
+      "justification": "Severe pothole located adjacent to high-speed public transport and heavy commuter traffic."
+    },
+    "agent4_output": {
+      "complaint_letter": "Dear Road Authority...\nThis letter is submitted to urge immediate attention to the dangerous road surface erosion on Anna Nagar Main Road. Speeding commuter vehicles are risking major multi-car crashes daily.",
+      "citizen_update": "Temporary cold patch applied; scheduled for complete resurfacing."
+    },
+    "lat": 13.085,
+    "lng": 80.212,
+    "is_valid": true,
+    "processing_status": "done"
+  },
+  {
+    "id": "report_seed2",
+    "photo": "/assets/water_leak_pipe.jpg",
+    "description": "High-pressure freshwater pipeline leakage at Marina Beach Road. Water is spraying onto the pedestrian footpath, causing severe waterlogging and wastage of clean public water.",
+    "location": "Marina Beach Road near Light House, Triplicane",
+    "timestamp": "2026-06-14T07:55:16.420Z",
+    "reporter_name": "Meera Sen",
+    "status": "Processed",
+    "current_step": "done",
+    "points_earned": 35,
+    "upvotes": 14,
+    "verifications": 2,
+    "verified_by": [
+      "Anand Verma",
+      "Kabir Roy"
+    ],
+    "comments": [
+      {
+        "id": "c_s2",
+        "author": "Anand Verma",
+        "text": "Water pressure in our apartment blocks dropped significantly since this morning.",
+        "timestamp": "2026-06-15T07:55:16.420Z"
+      }
+    ],
+    "solutions": [
+      {
+        "id": "s_s2",
+        "title": "Replace Main Pressure Valve",
+        "description": "Isolate the main feed and mount a new high-load lock valve to secure the bypass pipeline.",
+        "upvotes": 7,
+        "creator": "Meera Sen",
+        "status": "Proposed"
+      }
+    ],
+    "agent1_output": {
+      "category": "Water Leakage",
+      "description": "High-pressure municipal water line burst flooding coastal footpath.",
+      "visible_hazards": [
+        "Sub-surface flooding",
+        "Soil erosion under footpath",
+        "Freshwater wastage"
+      ],
+      "visual_confidence_score": 95
+    },
+    "agent2_output": {
+      "is_duplicate": false,
+      "matched_report_id": null,
+      "reasoning": "No duplicate water leaks reported at this block."
+    },
+    "agent3_output": {
+      "priority_score": 7,
+      "criticality_level": "High",
+      "department": "Metro Water & Sewerage Board",
+      "justification": "Significant mains bursting leaking high volumes of utility water into public walkways."
+    },
+    "agent4_output": {
+      "complaint_letter": "Dear Water Commissioner...\nWe are writing to alert you to a critical water main breach on the Marina Beach Road walkway. The volume of water threatens to undermine the concrete foundation of the coastal path.",
+      "citizen_update": "Mains isolated; engineering crew currently replacing the fractured pressure coupling."
+    },
+    "lat": 13.0427,
+    "lng": 80.2811,
+    "is_valid": true,
+    "processing_status": "done"
+  },
+  {
+    "id": "report_seed3",
+    "photo": "/assets/garbage_pile_street.jpg",
+    "description": "A large illegal dumpsite has formed at the vacant lot near the primary school. Garbage is overflowing onto the street, attracting stray animals and creating severe sanitary issues.",
+    "location": "Anna Nagar West Extension Sector 3, Anna Nagar",
+    "timestamp": "2026-06-23T07:55:16.420Z",
+    "reporter_name": "Kabir Roy",
+    "status": "Analyzing",
+    "current_step": "resolution_drafting",
+    "points_earned": 15,
+    "upvotes": 6,
+    "verifications": 1,
+    "verified_by": [
+      "Priya Sharma"
+    ],
+    "comments": [
+      {
+        "id": "c_s3",
+        "author": "Aarav Patel",
+        "text": "Stray dogs are tearing open the bags, spreading litter everywhere.",
+        "timestamp": "2026-06-24T07:55:16.420Z"
+      }
+    ],
+    "solutions": [
+      {
+        "id": "s_s3",
+        "title": "Install Trash Bin & Fence Off Lot",
+        "description": "Erect a wire mesh fence around the vacant plot and post warning signage against illegal dumping.",
+        "upvotes": 11,
+        "creator": "Kabir Roy",
+        "status": "Proposed"
+      }
+    ],
+    "agent1_output": {
+      "category": "Garbage Accumulation",
+      "description": "Large solid municipal garbage accumulation in vacant plot behind school.",
+      "visible_hazards": [
+        "Sanitary contamination",
+        "Pest breeding hazard",
+        "Visual blight"
+      ],
+      "visual_confidence_score": 97
+    },
+    "agent2_output": {
+      "is_duplicate": false,
+      "matched_report_id": null,
+      "reasoning": "No matching garbage report in the vicinity of Anna School perimeter."
+    },
+    "agent3_output": {
+      "priority_score": 5,
+      "criticality_level": "Medium",
+      "department": "Municipal Sanitation Department",
+      "justification": "Accumulated illegal dumping located in close proximity to an active primary educational institute."
+    },
+    "agent4_output": null,
+    "lat": 13.089,
+    "lng": 80.201,
+    "is_valid": true,
+    "processing_status": "processing"
+  },
+  {
+    "id": "report_seed4",
+    "photo": "/assets/broken_streetlight_wires.jpg",
+    "description": "Three consecutive streetlight posts are completely non-functional under the Guindy flyover. The area is pitch black after 6 PM, posing safety concerns for pedestrians and motorcyclists.",
+    "location": "GST Road Flyover Underpass, Guindy",
+    "timestamp": "2026-06-25T07:55:16.420Z",
+    "reporter_name": "Rajesh Kumar",
+    "status": "New",
+    "current_step": "queued",
+    "points_earned": 10,
+    "upvotes": 8,
+    "verifications": 0,
+    "verified_by": [],
+    "comments": [],
+    "solutions": [],
+    "agent1_output": {
+      "category": "Broken Streetlight",
+      "description": "Consecutive streetlights broken on highly-trafficked underpass.",
+      "visible_hazards": [
+        "Zero nighttime visibility",
+        "Pedestrian security threat",
+        "Underpass crash risk"
+      ],
+      "visual_confidence_score": 92
+    },
+    "agent2_output": {
+      "is_duplicate": false,
+      "matched_report_id": null,
+      "reasoning": "No existing streetlight failures registered under Guindy flyover."
+    },
+    "agent3_output": {
+      "priority_score": 3,
+      "criticality_level": "Low",
+      "department": "Electrical & Public Lighting Dept",
+      "justification": "Complete street darkness under busy highway bypass. Poses security and collision risks at night."
+    },
+    "agent4_output": null,
+    "lat": 13.008,
+    "lng": 80.213,
+    "is_valid": true,
+    "processing_status": "processing"
+  },
+
+  {
+    "id": "report_seed6",
+    "photo": "/assets/structural_damage_roof.jpg",
+    "description": "Severe structural concrete degradation observed with deep cracks in the retaining wall of Adyar Bridge. Large chunks of concrete are spalling and falling onto the service road underneath.",
+    "location": "Adyar Bridge Overpass, Adyar",
+    "timestamp": "2026-06-04T07:55:16.420Z",
+    "reporter_name": "Siddharth Sharma",
+    "status": "Assigned",
+    "current_step": "done",
+    "points_earned": 60,
+    "upvotes": 24,
+    "verifications": 5,
+    "verified_by": [
+      "Amit Patel",
+      "Meera Sen",
+      "Kabir Roy",
+      "Aarav Patel",
+      "Priya Sharma"
+    ],
+    "comments": [
+      {
+        "id": "c_s6",
+        "author": "Kabir Roy",
+        "text": "I felt a small concrete chunk hit my car roof this morning! This must be cordoned off.",
+        "timestamp": "2026-06-05T07:55:16.420Z"
+      }
+    ],
+    "solutions": [
+      {
+        "id": "s_s6",
+        "title": "Mount Steel Safety Netting",
+        "description": "Install structural catch nets beneath the flyover gaps to prevent concrete debris from striking traffic.",
+        "upvotes": 14,
+        "creator": "Vikram Malhotra",
+        "status": "Under Review"
+      }
+    ],
+    "agent1_output": {
+      "category": "Structural Hazard",
+      "description": "Concrete structural flyover railing fracture with falling concrete debris.",
+      "visible_hazards": [
+        "Structural concrete fracture",
+        "Falling debris hazard",
+        "Pedestrian impact risk"
+      ],
+      "visual_confidence_score": 99
+    },
+    "agent2_output": {
+      "is_duplicate": false,
+      "matched_report_id": null,
+      "reasoning": "No existing flyover railing failure reported here."
+    },
+    "agent3_output": {
+      "priority_score": 10,
+      "criticality_level": "Critical",
+      "department": "Public Works Department (PWD)",
+      "justification": "Falling structural concrete over active vehicular lanes creates an immediate threat of lethal accidents."
+    },
+    "agent4_output": {
+      "complaint_letter": "Dear Director of Public Works...\nThis letter issues an emergency warning concerning failing structural concrete on the central flyover railing. Debris is actively falling into heavy freeway traffic.",
+      "citizen_update": "Underpass lane closed; structural engineers have mounted steel support brackets."
+    },
+    "lat": 13.0125,
+    "lng": 80.2515,
+    "is_valid": true,
+    "processing_status": "done",
+    "ngo_claimed_by": "Chennai Civic Action Group",
+    "assigned_department": "Public Works Department (PWD)",
+    "estimated_completion_days": 5
+  },
+  {
+    "id": "report_3x9jlioj7",
+    "photo": "/assets/pothole_road_damage.jpg",
+    "description": "deep pothole",
+    "location": "New Washermenpet",
+    "timestamp": "2026-06-26T09:42:06.459Z",
+    "reporter_name": "Anonymous",
+    "status": "Processed",
+    "current_step": "done",
+    "points_earned": 50,
+    "upvotes": 1,
+    "verifications": 0,
+    "verified_by": [],
+    "comments": [],
+    "solutions": [],
+    "agent1_output": {
+      "category": "Pothole",
+      "description": "A metal utility plate is set into cracked, sunken asphalt, creating a depression in the roadway surface near a bridge railing.",
+      "visible_hazards": [
+        "on a curve"
+      ],
+      "visual_confidence_score": 90
+    },
+    "agent2_output": {
+      "is_duplicate": false,
+      "matched_report_id": null,
+      "reasoning": "The new report is located in New Washermenpet, whereas the only existing report is located on Anna Nagar Main Road, which is a completely different area. Additionally, the specific description details differ (utility plate in sunken asphalt near a bridge railing vs. severe pavement cavity causing tyre blowouts)."
+    },
+    "agent3_output": {
+      "priority_score": 7,
+      "criticality_level": "High",
+      "department": "Roads & Infrastructure Department",
+      "justification": "The deep pothole and sunken asphalt are located on a curve near a bridge railing, posing a high risk of vehicular instability and potential collisions with the barrier. Immediate intervention is required to restore road safety."
+    },
+    "agent4_output": {
+      "complaint_letter": "To the Roads & Infrastructure Department,\n\nWe are writing on behalf of the citizen civic body to formally report a high-priority road hazard identified at [LOCATION] on [DATE] (Ref: [TRACKING_ID]), reported by [REPORTER_NAME].\n\nThe issue involves a deep pothole and sunken asphalt situated on a curve near a bridge railing. This positioning poses a severe risk of vehicular instability and potential collisions with the bridge barrier. Due to the high criticality of this hazard and its potential impact on public safety, we request that your department inspect and resolve this issue within 1 week.\n\nPlease confirm receipt of this complaint and provide an expected completion date.\n\nSincerely,\nCivicMind Citizen Body",
+      "citizen_update": "We have reviewed your report about the deep pothole near the bridge railing and escalated it to the Roads & Infrastructure Department due to the high safety risks on the curve. We have requested that they address this hazard within one week to ensure the road is safe. We will monitor the situation closely and notify you as soon as the repairs are scheduled or completed."
+    },
+    "is_valid": true,
+    "processing_status": "done",
+    "lat": 13.0801,
+    "lng": 80.2225
+  },
+  {
+    "id": "report_rxrwcb6xg",
+    "photo": "/assets/garbage_pile_street.jpg",
+    "description": "garbage",
+    "location": "Anna Nagar Main Road, Anna Nagar",
+    "timestamp": "2026-06-27T07:30:26.360Z",
+    "reporter_name": "Akshaya",
+    "status": "Processed",
+    "current_step": "done",
+    "points_earned": 50,
+    "upvotes": 1,
+    "verifications": 0,
+    "verified_by": [],
+    "comments": [],
+    "solutions": [],
+    "agent1_output": {
+      "category": "Garbage Accumulation",
+      "description": "A large pile of black plastic trash bags and cardboard boxes is overflowing onto the sidewalk next to several full waste dumpsters.",
+      "visible_hazards": [],
+      "visual_confidence_score": 98
+    },
+    "agent2_output": {
+      "is_duplicate": false,
+      "matched_report_id": null,
+      "reasoning": "No existing reports to compare with."
+    },
+    "agent3_output": {
+      "priority_score": 5,
+      "criticality_level": "Medium",
+      "department": "Sanitation Department",
+      "justification": "The overflowing waste on a busy main road blocks the sidewalk, presenting public hygiene concerns and forcing pedestrians onto the street."
+    },
+    "agent4_output": {
+      "complaint_letter": "To the Sanitation Department,\n[DATE]\n\nRe: Urgent Garbage Accumulation at [LOCATION] (Tracking ID: [TRACKING_ID])\n\nOn behalf of concerned citizens, we are writing to formally report a significant garbage accumulation issue at [LOCATION]. Overflowing waste is currently blocking the sidewalk, presenting serious public hygiene concerns and forcing pedestrians onto the busy main road, creating an immediate safety hazard.\n\nThis issue has been assessed at a Medium criticality level due to the pedestrian obstruction and sanitation risks. We request that the Sanitation Department investigate this matter and clear the accumulation. As per standard municipal response guidelines for Medium priority issues, we expect a resolution or formal update within 2 weeks.\n\nThank you for your prompt attention to restoring safety and cleanliness to our community.\n\nSincerely,\n[REPORTER_NAME]\nCivicMind Citizen Body",
+      "citizen_update": "We have received your report regarding the overflowing garbage blocking the sidewalk, which is forcing pedestrians onto the road. This issue has been logged and forwarded directly to the Sanitation Department for clean-up. They are expected to address this and clear the walkway within the next two weeks to restore safety and cleanliness."
+    },
+    "is_valid": true,
+    "processing_status": "done",
+    "lat": 13.0840278,
+    "lng": 80.1979943
+  }
+]

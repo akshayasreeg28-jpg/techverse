@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-civic-blue: #0f4c75;
+  --color-civic-teal: #3282b8;
+  --color-low-green: #22c55e;
+  --color-med-yellow: #eab308;
+  --color-high-orange: #f97316;
+  --color-crit-red: #ef4444;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    @apply bg-slate-50 text-slate-900 antialiased;
+  }
+}
+
+/* Geometric Balance Custom Agent Timeline Styles */
+.agent-node {
+  position: relative;
+  border-left: 2px solid #e2e8f0;
+  margin-left: 14px;
+  padding-left: 24px;
+  padding-bottom: 18px;
+}
+
+.agent-node::before {
+  content: '';
+  position: absolute;
+  left: -8px;
+  top: 0;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--color-civic-teal);
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 1px var(--color-civic-teal);
+}
+
+.agent-node:last-child {
+  border-left-color: transparent;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+@keyframes soundwave {
+  0%, 100% {
+    transform: scaleY(0.2);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.soundwave-bar {
+  animation: soundwave 1s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.soundwave-bar:nth-child(1) { animation-delay: 0.1s; }
+.soundwave-bar:nth-child(2) { animation-delay: 0.4s; }
+.soundwave-bar:nth-child(3) { animation-delay: 0.2s; }
+.soundwave-bar:nth-child(4) { animation-delay: 0.6s; }
+.soundwave-bar:nth-child(5) { animation-delay: 0.3s; }
+.soundwave-bar:nth-child(6) { animation-delay: 0.5s; }
+.soundwave-bar:nth-child(7) { animation-delay: 0.15s; }
+.soundwave-bar:nth-child(8) { animation-delay: 0.45s; }
+
+/* Leaflet DivIcon reset to allow custom rounded colored circle markers to show properly */
+.leaflet-div-icon {
+  background: transparent !important;
+  border: none !important;
+}
+
+/* Global Dark Mode Adaptability Overrides */
+.dark {
+  color-scheme: dark;
+}
+
+.dark body {
+  background-color: #020617 !important; /* slate-950 */
+  color: #f1f5f9 !important; /* slate-100 */
+}
+
+.dark .bg-white {
+  background-color: #0f172a !important; /* slate-900 */
+}
+
+.dark .text-slate-900 {
+  color: #f8fafc !important; /* slate-50 */
+}
+
+.dark .text-slate-800 {
+  color: #f1f5f9 !important; /* slate-100 */
+}
+
+.dark .text-slate-700 {
+  color: #e2e8f0 !important; /* slate-200 */
+}
+
+.dark .text-slate-600 {
+  color: #cbd5e1 !important; /* slate-300 */
+}
+
+.dark .text-slate-500 {
+  color: #94a3b8 !important; /* slate-400 */
+}
+
+.dark .text-slate-400 {
+  color: #64748b !important; /* slate-500 */
+}
+
+.dark .border-slate-200,
+.dark .border-slate-200\/80,
+.dark .border-slate-200\/50,
+.dark .border-slate-200\/40,
+.dark .border-slate-100 {
+  border-color: #1e293b !important; /* slate-800 */
+}
+
+.dark .divide-slate-200 > :not([hidden]) ~ :not([hidden]),
+.dark .divide-slate-100 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #1e293b !important;
+}
+
+.dark .bg-slate-50 {
+  background-color: #020617 !important; /* slate-950 */
+}
+
+.dark .bg-slate-100 {
+  background-color: #1e293b !important; /* slate-800 */
+}
+
+.dark .bg-slate-200 {
+  background-color: #334155 !important; /* slate-700 */
+}
+
+.dark .hover\:bg-slate-50:hover {
+  background-color: #1e293b70 !important;
+}
+
+.dark .hover\:bg-slate-100:hover {
+  background-color: #1e293b !important;
+}
+
+.dark .agent-node {
+  border-left-color: #1e293b !important;
+}
+
+.dark .agent-node::before {
+  background: var(--color-civic-teal) !important;
+  border-color: #0f172a !important;
+  box-shadow: 0 0 0 1px var(--color-civic-teal) !important;
+}
+
+.dark input,
+.dark select,
+.dark textarea {
+  background-color: #1e293b !important; /* slate-800 */
+  color: #f8fafc !important;
+  border-color: #334155 !important;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #64748b !important;
+}
+
+/* Custom Leaflet Tooltip override */
+.custom-marker-tooltip {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+.custom-marker-tooltip:before {
+  display: none !important;
+}
+
+

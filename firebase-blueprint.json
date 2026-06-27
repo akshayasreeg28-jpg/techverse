@@ -1,0 +1,44 @@
+{
+  "entities": {
+    "Report": {
+      "title": "Report",
+      "description": "CityLens Pothole / Infrastructure Incident Audit Log",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated user's unique ID"
+        },
+        "userEmail": {
+          "type": "string",
+          "format": "email",
+          "description": "Authenticated user's email address"
+        },
+        "reportId": {
+          "type": "string",
+          "description": "Locally tracked civic report identifier"
+        },
+        "timestamp": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Timestamp when the report was synchronized"
+        },
+        "status": {
+          "type": "string",
+          "description": "Status of the civic report"
+        },
+        "description": {
+          "type": "string",
+          "description": "Brief description of the synced incident report"
+        }
+      },
+      "required": ["userId", "reportId", "timestamp", "status"]
+    }
+  },
+  "firestore": {
+    "/reports/{reportId}": {
+      "schema": "Report",
+      "description": "Collection of synced civic infrastructure reports"
+    }
+  }
+}

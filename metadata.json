@@ -1,0 +1,10 @@
+{
+  "name": "CityLens AI",
+  "description": "AI-Powered Smart Civic Intelligence Platform",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
